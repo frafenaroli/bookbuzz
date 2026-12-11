@@ -417,5 +417,15 @@
     "indipendente": null,
     "gruppo": null,
     "nota": "proprietà non verificata (aggiunto il 20 novembre 2026)"
+  },
+  "Fanucci": {
+    "indipendente": true,
+    "gruppo": null,
+    "nota": "Fanucci Editore, casa editrice familiare romana; CLAUDE.md cita il suo marchio TimeCrime come indipendente"
+  },
+  "Bibliotheka": {
+    "indipendente": null,
+    "gruppo": null,
+    "nota": "Bibliotheka Edizioni (Roma): proprietà non verificata"
   }
 }
